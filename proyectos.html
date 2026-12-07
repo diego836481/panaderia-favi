@@ -1,0 +1,296 @@
+<doctype html>
+<html lang="es">
+<head>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+        <meta name="description" content="" />
+        <meta name="author" content="" />
+        <title>panaderia favi</title>
+        <link rel="icon" type="image/x-icon" href="assets/favicon.ico" />
+        <script src="https://use.fontawesome.com/releases/v6.3.0/js/all.j" crossorigin="anonymous"></script>
+        <link href="https://fonts.googleapis.com/css?family=Montserrat:400,700" rel="stylesheet" type="text/css" />
+        <link href="https://fonts.googleapis.com/css?family=Roboto+Slab:400,100,300,700" rel="stylesheet" type="text/css" />
+        <link href="css/styles.css" rel="stylesheet" /></head>
+
+<style>
+   body{
+      background-repeat: no-repeat;
+      background-size: 100%;
+      background-position: center;
+      background-color: #FFF4E2;
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   height: 100vh;
+   margin: 0;
+}
+.f´{
+
+}
+.principal{
+   padding: 15px;
+   border-radius: 8px;
+}
+.caja{    
+   diplay:flex;
+   flex-wrap:wrap;
+   display: grid;grid-template-columns:repeat(4, 1fr);
+   grid-template-rows:repeat(3,auto);
+   gap:20px;
+
+}
+.d{
+
+   border:3px;
+   display: flex;
+   justify-content: center;
+   align-items: center;
+}
+.partes{
+    flex-grow:2;
+    flex-basis:200;
+   position: relative;
+   width: 250px;
+   height: 150px;
+   border-radius: 12px;
+   overflow: hidden;
+   box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+.partes img{
+   width: 150pt;
+   height: px;
+   z-index:1;
+   object-fit: cover;
+   display: block;
+   transition: transform 0.3s ease;
+}
+.contenido-difuminado{
+   position: absolute;
+   bottom: 0;
+   left: 0;
+   width: 100%;
+   height: 100%;
+   z-index: 2;
+   background: rgba(0, 0, 0, 0.4);
+   background-filter:blur(8px);
+   -webkit-backdrop-filter:blur(8px);
+   color:white;
+   box-sizing: border-box;
+   padding: 25px;
+   display: flex;
+   flex-direction: column;
+   justify-content: center;
+   opacity: 0;
+   transform: translateY(20px);
+   transition: opacity 0.4s ease,transform 0.4s ease;
+
+
+}
+.contenido-difuminado h3{
+   margin-top:0;
+   font-size: 1.4rem;
+   margin-bottom: 10px;
+   color:lightblue;
+}
+.contenido-difuminado p {
+   font-family: arial;
+   font-size:150%;
+   line-height: 1.5;
+   margin: 0;
+}
+.partes:hover .contenido-difuminado{
+   opacity:1;
+   transform: translateY(0);
+}
+.partes:hover img{
+   transform:scale(1.5);
+}
+.m{
+   text-align: center;
+   color: brown;
+   font-size: 90px;
+   font-family: arial, sans-serif;
+   text-transform: uppercase;
+   margin-bottom: 25px;
+
+}
+</style>
+<body id="page-top">
+
+        <nav class="navbar navbar-expand-lg navbar-dark fixed-top" id="mainNav">
+            <div class="container">
+                
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarResponsive" aria-controls="navbarResponsive" aria-expanded="false" aria-label="Toggle navigation">
+                    Menu
+                    <i class="fas fa-bars ms-1"></i>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarResponsive">
+                    <ul class="navbar-nav text-uppercase ms-auto py-4 py-lg-0">
+                        <li class="nav-item"><a class="nav-link" href="inicio.html">inicio</a></li>
+                        <li class="nav-item"><a class="nav-link" href="proyectos.html">menu</a></li>
+                        <li class="nav-item"><a class="nav-link" href="CATALOGOPANADERIA.html">comprar</a></li>
+                        <li class="nav-item"><a class="nav-link" href="horario.html">horarios</a></li>
+                        <li class="nav-item"><a class="nav-link" href="planes.html">planes tarifarios</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+        <br><br>
+<h1 class="m"> MENU</h1>
+<div class="principal">
+<div class="caja">
+   <div class="partes">
+      <div class="d">
+      <img src="assets/dona.jpg" alt="pan">
+   <div class="contenido-difuminado">
+       <h3> DONA</h3>
+         <p> pan circular con cubierta de chocolate</p>
+</div>
+</div>
+   </div>
+   <div class="partes">
+   <div class="d">
+      <img src="assets/concha.jpg" alt="amor">
+   <div class="contenido-difuminado">
+      <h3>concha</h3>
+      <p>masa de pan con dulce en la parte superios</p>
+   </div>
+</div>
+   </div>
+   <div class="partes">
+      <div class="d">
+      <img src="assets/cro.jpg" alt="amor">
+   <div class="contenido-difuminado">
+      <h3>croasan</h3>
+      <p>pan de mantequilla</p>
+</div>
+   </div>
+</div>
+   <div class="partes">
+      <div class="d">
+      <img src="assets/r.jpg" alt="amor">
+   <div class="contenido-difuminado">
+      <h3>rollo de canela</h3>
+      <p>rico pan de canela</p>
+</div>
+   </div>
+</div>
+   <div class="partes">
+      <div class="d">
+      <img src="assets/oreja.jpe" alt="amor">
+   <div class="contenido-difuminado">
+      <h3>oreja</h3>
+      <p>rico pan con azucar</p>
+</div>
+   </div>
+</div>
+   <div class="partes">
+      <div class="d">
+      <img src="assets/e.jpg" alt="amor">
+   <div class="contenido-difuminado">
+      <h3>pan de elote</h3>
+      <p>rico pan de elote   </p>
+</div>
+   </div>
+</div>
+<div class="partes">
+      <div class="d">
+      <img src="assets/queso.jpg" alt="amor">
+   <div class="contenido-difuminado">
+      <h3ww>pan de queso</h3>
+      <p>pan con queso muy rico   </p>
+</div>
+   </div>
+</div>
+<div class="partes">
+      <div class="d">
+      <img src="assets/Rosca-de-reyes_Elektra.jpg" alt="amor">
+   <div class="contenido-difuminado">
+      <h3ww>rosca de reyes</h3>
+      <p>pan festivo</p>
+</div>
+   </div>
+</div>
+<div class="partes">
+      <div class="d">
+      <img src="assets/b.jpg" alt="amor">
+   <div class="contenido-difuminado">
+      <h3ww>bolillo</h3>
+      <p>rico   </p>
+</div>
+   </div>
+</div>
+<div class="partes">
+      <div class="d">
+      <img src="assets/t.jpg" alt="amor">
+   <div class="contenido-difuminado">
+      <h3ww>trenza</h3>
+      <p>pan horneado cuya masa en tiras y se entrelaza </p>
+</div>
+   </div>
+</div>
+<div class="partes">
+      <div class="d">
+      <img src="assets/ojalde.jpg" alt="amor">
+   <div class="contenido-difuminado">
+      <h3ww>hojaldre</h3>
+      <p>masa crujiente para elaborar panes</p>
+</div>
+   </div>
+</div>
+<div class="partes">
+      <div class="d">
+      <img src="assets/ba.jpg" alt="amor">
+   <div class="contenido-difuminado">
+      <h3ww>pan de masa madre</h3>
+      <p>pan echo con masa madre</p>
+</div>
+   </div>
+</div>
+<div class="partes">
+      <div class="d">
+      <img src="assets/OIP (2).webp" alt="amor">
+   <div class="contenido-difuminado">
+      <h3ww>chilindrina</h3>
+      <p>pan de harina de trigo,levadura,huevos,canela y aucar</p>
+</div>
+   </div>
+</div>
+<div class="partes">
+      <div class="d">
+      <img src="assets/cuadro.jpg" alt="amor">
+   <div class="contenido-difuminado">
+      <h3ww>cuadrito</h3>
+      <p>pan tradicional de panaderia mexicana, suave densa</p>
+</div>
+   </div>
+</div>
+<div class="partes">
+      <div class="d">
+      <img src="assets/empanada.jpg" alt="amor">
+   <div class="contenido-difuminado">
+      <h3ww>empanada</h3>
+      <p>pan de masa fina, rellena de dulce o salada, horneada o frita </p>
+</div>
+   </div>
+</div>
+<div class="partes">
+      <div class="d">
+      <img src="assets/chocolati.jpg" alt="amor">
+   <div class="contenido-difuminado">
+      <h3ww>chocolatin</h3>
+      <p>pan de masa de hojaldre rello de chocolate</p>
+</div>
+   </div>
+</div>
+</div>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js"></script>
+        <!-- Core theme JS-->
+        <script src="js/scripts.js"></script>
+        <!-- * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * *-->
+        <!-- * *                               SB Forms JS                               * *-->
+        <!-- * * Activate your form at https://startbootstrap.com/solution/contact-forms * *-->
+        <!-- * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * *-->
+        <script src="https://cdn.startbootstrap.com/sb-forms-latest.js"></script>
+</body>
+</html>

@@ -1,0 +1,329 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <link rel="stylesheet" href="css/catalogo.css">
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+        <meta name="description" content="" />
+        <meta name="author" content="" />
+        <title>panaderia favi</title>
+        <link rel="icon" type="image/x-icon" href="assets/favicon.ico" />
+        <script src="https://use.fontawesome.com/releases/v6.3.0/js/all.j" crossorigin="anonymous"></script>
+        <link href="https://fonts.googleapis.com/css?family=Montserrat:400,700" rel="stylesheet" type="text/css" />
+        <link href="https://fonts.googleapis.com/css?family=Roboto+Slab:400,100,300,700" rel="stylesheet" type="text/css" />
+        <link href="css/styles.css" rel="stylesheet" />
+    <title>Panadería</title>
+<style>
+    
+* {
+    box-sizing: border-box;
+}
+
+html, body {
+    width: 100%;
+    min-height: 100%;
+}
+
+body {
+    padding: 15px;
+}
+
+.seccionpanaderia {
+    width: 100%;
+    max-width: 850px;
+    padding: 20px;
+}
+
+.contenedores {
+    width: 100%;
+    max-width: 800px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.contenedor1,
+.contenedor2,
+.contenedor3,
+.contenedor4,
+.contenedor5,
+.contenedor6,
+.contenedor7,
+.contenedor8 {
+    flex-shrink: 0;
+}
+
+
+@media screen and (max-width: 480px) {
+
+    body {
+        padding: 5px;
+        align-items: flex-start;
+    }
+
+    .seccionpanaderia {
+        width: 100%;
+        padding: 10px 5px;
+    }
+
+    .Titulo {
+        font-size: 28px;
+        margin-bottom: 20px;
+    }
+
+    .contenedores {
+        width: 100%;
+        gap: 10px;
+        justify-content: center;
+    }
+
+    .contenedor1,
+    .contenedor2,
+    .contenedor3,
+    .contenedor4,
+    .contenedor5,
+    .contenedor6,
+    .contenedor7,
+    .contenedor8 {
+        width: calc(50% - 10px);
+        height: 250px;
+        padding: 8px;
+    }
+
+    .imagen1,
+    .imagen2,
+    .imagen3,
+    .imagen4,
+    .imagen5,
+    .imagen6,
+    .imagen7,
+    .imagen8 {
+        width: 100px;
+        height: 100px;
+    }
+
+    .contenedores h2 {
+        font-size: 16px;
+        text-align: center;
+    }
+
+    .boton1,
+    .boton2,
+    .boton3,
+    .boton4,
+    .boton5,
+    .boton6,
+    .boton7,
+    .boton8 {
+        width: 100%;
+        font-size: 12px;
+        padding: 8px 3px;
+    }
+
+    .compra {
+        max-width: 200px;
+        width: 100%;
+    }
+
+    #monto {
+        max-width: 100%;
+    }
+
+    #Resultado {
+        font-size: 16px;
+    }
+
+    #mainNav .container {
+        padding: 5px;
+    }
+
+    .navbar-nav {
+        text-align: center;
+    }
+
+}
+</style>
+</head>
+<body id="page-top">
+        <nav class="navbar navbar-expand-lg navbar-dark fixed-top" id="mainNav">
+            <div class="container">
+                
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarResponsive" aria-controls="navbarResponsive" aria-expanded="false" aria-label="Toggle navigation">
+                    Menu
+                    <i class="fas fa-bars ms-1"></i>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarResponsive">
+                    <ul class="navbar-nav text-uppercase ms-auto py-4 py-lg-0">
+                        <li class="nav-item"><a class="nav-link" href="inicio.html">inicio</a></li>
+                        <li class="nav-item"><a class="nav-link" href="proyectos.html">menu</a></li>
+                        <li class="nav-item"><a class="nav-link" href="CATALOGOPANADERIA.html">comprar</a></li>
+                        <li class="nav-item"><a class="nav-link" href="horario.html">horarios</a></li>
+                        <li class="nav-item"><a class="nav-link" href="planes.html">planes tarifarios</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+
+    <div class="seccionpanaderia">
+
+        <h1 class="Titulo">Panadería Fabi</h1>
+
+        <div class="contenedores">
+
+            <div class="contenedor1">
+                <img src="assets/concha.jpe" class="imagen1">
+                <h2>Concha - $15</h2>
+                <input type="number" class="boton1" placeholder="Ingresa la cantidad" id="btn1" min="0">
+            </div>
+
+            <div class="contenedor2">
+                <img src="assets/cuerno.jpe"class="imagen2">
+                <h2>Cuernito - $22</h2>
+                <input type="number" class="boton2" placeholder="Ingresa la cantidad" id="btn2" min="0">
+            </div>
+
+            <div class="contenedor3">
+                <img src="assets/bolillo.jpe" class="imagen3">
+                <h2>Bolillo - $5</h2>
+                <input type="number" class="boton3" placeholder="Ingresa la cantidad" id="btn3" min="0">
+            </div>
+
+            <div class="contenedor4">
+                <img src="assets/dona.jpg" class="imagen4">
+                <h2>Dona - $18</h2>
+                <input type="number" class="boton4" placeholder="Ingresa la cantidad" id="btn4" min="0">
+            </div>
+
+            <div class="contenedor5">
+                <img src="assets/oreja.jpe" class="imagen5">
+                <h2>Oreja - $16</h2>
+                <input type="number" class="boton5" placeholder="Ingresa la cantidad" id="btn5" min="0">
+            </div>
+
+            <div class="contenedor6">
+                <img src="assets/ojo.jpe" class="imagen6">
+                <h2>Ojo - $18</h2>
+                <input type="number" class="boton6" placeholder="Ingresa la cantidad" id="btn6" min="0">
+            </div>
+
+            <div class="contenedor7">
+                <img src="assets/bigote.jpe" class="imagen7">
+                <h2>Bigote - $15</h2>
+                <input type="number" class="boton7" placeholder="Ingresa la cantidad" id="btn7" min="0">
+            </div>
+
+            <div class="contenedor8">
+                <img src="assets/chilindrina.jpe" class="imagen8">
+                <h2>Chilindrina - $17</h2>
+                <input type="number" class="boton8" placeholder="Ingresa la cantidad" id="btn8" min="0">
+            </div>
+
+        </div>
+
+        <button type="button" id="ordenar" class="compra">Ordenar</button>
+
+        <p id="Resultado"></p>
+
+        <input type="number" id="monto" disabled>
+
+        <br>
+
+        <button type="button" id="comprar" class="compra">Confirmar compra</button>
+
+    </div>
+
+    <script>
+
+const inputTotal = document.getElementById("monto");
+const botonComprar = document.getElementById("comprar");
+
+document.getElementById("ordenar").addEventListener("click", () => {
+
+    const cantidad1 = Number(document.getElementById("btn1").value);
+    const cantidad2 = Number(document.getElementById("btn2").value);
+    const cantidad3 = Number(document.getElementById("btn3").value);
+    const cantidad4 = Number(document.getElementById("btn4").value);
+    const cantidad5 = Number(document.getElementById("btn5").value);
+    const cantidad6 = Number(document.getElementById("btn6").value);
+    const cantidad7 = Number(document.getElementById("btn7").value);
+    const cantidad8 = Number(document.getElementById("btn8").value);
+
+    const p1 = 15;
+    const p2 = 22;
+    const p3 = 5;
+    const p4 = 18;
+    const p5 = 16;
+    const p6 = 18;
+    const p7 = 15;
+    const p8 = 17;
+
+    const total1 = cantidad1 * p1;
+    const total2 = cantidad2 * p2;
+    const total3 = cantidad3 * p3;
+    const total4 = cantidad4 * p4;
+    const total5 = cantidad5 * p5;
+    const total6 = cantidad6 * p6;
+    const total7 = cantidad7 * p7;
+    const total8 = cantidad8 * p8;
+
+    const total = total1 + total2 + total3 + total4 +
+                  total5 + total6 + total7 + total8;
+
+    inputTotal.value = total;
+
+    if (total <= 0) {
+        document.getElementById("Resultado").textContent =
+        "Selecciona al menos un producto.";
+        return;
+    }
+
+    localStorage.setItem("cantidad1", cantidad1);
+    localStorage.setItem("cantidad2", cantidad2);
+    localStorage.setItem("cantidad3", cantidad3);
+    localStorage.setItem("cantidad4", cantidad4);
+    localStorage.setItem("cantidad5", cantidad5);
+    localStorage.setItem("cantidad6", cantidad6);
+    localStorage.setItem("cantidad7", cantidad7);
+    localStorage.setItem("cantidad8", cantidad8);
+
+    localStorage.setItem("total1", total1);
+    localStorage.setItem("total2", total2);
+    localStorage.setItem("total3", total3);
+    localStorage.setItem("total4", total4);
+    localStorage.setItem("total5", total5);
+    localStorage.setItem("total6", total6);
+    localStorage.setItem("total7", total7);
+    localStorage.setItem("total8", total8);
+
+    document.getElementById("Resultado").textContent =
+    "Tu compra se ha registrado correctamente.";
+
+});
+
+botonComprar.addEventListener("click", () => {
+
+    const totalIngresado = inputTotal.value;
+
+    if (totalIngresado.trim() === "" || Number(totalIngresado) <= 0) {
+        document.getElementById("Resultado").textContent =
+        "Primero debes ordenar tus productos.";
+        return;
+    }
+
+    localStorage.setItem("totalGuardado", totalIngresado);
+
+    window.location.href = "TICKETDECOMPRA.html";
+
+});
+
+    </script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js"></script>
+        <!-- Core theme JS-->
+        <script src="js/scripts.js"></script>
+        <!-- * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * *-->
+        <!-- * *                               SB Forms JS                               * *-->
+        <!-- * * Activate your form at https://startbootstrap.com/solution/contact-forms * *-->
+        <!-- * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * *-->
+        <script src="https://cdn.startbootstrap.com/sb-forms-latest.js"></script>
+</body>
+</html>

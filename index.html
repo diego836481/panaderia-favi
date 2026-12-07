@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Validacion de texto</title>
+</head>
+<style>
+	body{
+		background-color: #FFCC99;
+	}
+	.cuadro{
+		background-color: #FFFFCC;
+		border: 3px solid #CC9966;
+		padding: 20px;
+		margin: 20px auto;
+		border-radius: 20px;
+		height: 500px;
+		width: 400px;
+		text-align: center;
+	}
+	.dato{
+		color: #CC9966;
+		font-family: Georgia;
+		font-size: 30px;
+		text-align: center;
+	}
+	.entra{
+		width: 390px;
+		height: 40px;
+		border: 3px solid #CC9966;
+		border-radius: 15px;
+		background-color: #FFCCCC;
+		color: #CC6600;
+		font-size: 20px;
+	}
+	.btn{
+		height: 50px;
+		width: 200px;
+		font-size: 30px;
+		font-family: Georgia;
+		border: 3px solid #CC9966;
+		background-color: #FFCCCC;
+		border-radius: 15px;
+		margin: 50px auto;
+		color: #CC6600;
+	}
+	.resu{
+		font-size: 20px;
+		font-family: Georgia;
+		text-align: center;
+		color: #CC6600;
+	}
+</style>
+<body>
+	<div class="cuadro">
+	<legend class="dato">Inicio de sesión</legend>
+	<br>
+	<br>
+	<label class="dato" >Usuario</label>
+	<br>
+	<br>
+	<input class="entra" type="text" id="usu" placeholder="pan">
+	<br>
+	<br>
+	<label class="dato" >Contraseña</label>
+	<br>
+	<br>
+	<input class="entra" type="password" id="con" placeholder="12345">
+	<br>
+	<br>
+	<button id="bot" class="btn">Ingreso</button>
+	<br>
+	<br>
+	<label id="res" class="resu"></label>
+	</div>
+	<script>
+		document.getElementById("bot").addEventListener("click", () => {
+			const si = String(document.getElementById("usu").value);
+			const di = String(document.getElementById("con").value);
+			const imagen = document.getElementById("immagen");
+
+			if(si=="pan")
+			{
+				if(di=="12345")
+			{
+		document.getElementById("res").textContent = "INGRESO CORRECTO";
+        window.location.href="inicio.html"
+				}
+			}
+
+			if(si == "pan")
+			{
+				if(di != "12345")
+				{
+		document.getElementById("res").textContent = "CONTRASEÑA INCORRECTA"
+				}
+			}
+
+			if(si != "pan")
+			{
+				if(di == "12345")
+				{
+		document.getElementById("res").textContent = "USUARIO INCORRECTO"
+				}
+			}
+			if(si != "pan")
+			{
+				if(di !="12345")
+				{
+		document.getElementById("res").textContent = "USUARIO Y CONTRASEÑA INCORRECTOS";
+				}
+			}
+		});
+	</script>
+</body>
+</html>

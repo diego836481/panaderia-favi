@@ -1,0 +1,105 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Resumen De Compra</title>
+</head>
+<style>
+    .p{
+        background-color: #FFCC99;
+    }
+    .t{
+        background-color: #FFFFCC;
+        border: 3px solid #CC9966;
+        padding: 20px;
+        margin: 20px auto;
+        border-radius: 20px;
+        height: 500px;
+        width: 400px;
+        text-align: center;
+    }
+    .titulo{
+        font-family: arial;
+        text-align: center;
+        margin: 20px auto;
+    }
+    .img{
+        height: 80px;
+        width: 300px;
+
+    }
+</style>
+<body>
+
+    <h2 class="titulo">Ticket De Compra</h2>
+    <div class="p">
+        <div class="t">
+            <p>El total a pagar es: </p>
+            <br>
+            <p class="resultado" id="textoRecibido">Esperando datos...</p>
+            <br>
+            <a href="inicio.html">Volver</a>
+            <br>
+            <br>
+            <br>
+            <img src="assets/bar.jpe" class="img">
+<p> favor de mostrar en el puesto, gracias</p>
+        </div>
+    </div>
+    <script>
+        
+const contenedorTexto = document.getElementById('textoRecibido');
+
+const cantidad1 = Number(localStorage.getItem("cantidad1"));
+const cantidad2 = Number(localStorage.getItem("cantidad2"));
+const cantidad3 = Number(localStorage.getItem("cantidad3"));
+const cantidad4 = Number(localStorage.getItem("cantidad4"));
+const cantidad5 = Number(localStorage.getItem("cantidad5"));
+const cantidad6 = Number(localStorage.getItem("cantidad6"));
+const cantidad7 = Number(localStorage.getItem("cantidad7"));
+const cantidad8 = Number(localStorage.getItem("cantidad8"));
+
+const totalRecuperado = localStorage.getItem("totalGuardado");
+
+contenedorTexto.textContent = "Tu compra:\n\n";
+
+if (cantidad1 > 0) {
+    contenedorTexto.textContent += "Concha - " + cantidad1 + " piezas - Precio: $15\n";
+}
+
+if (cantidad2 > 0) {
+    contenedorTexto.textContent += "Cuernito - " + cantidad2 + " piezas - Precio: $22\n";
+}
+
+if (cantidad3 > 0) {
+    contenedorTexto.textContent += "Bolillo - " + cantidad3 + " piezas - Precio: $5\n";
+}
+
+if (cantidad4 > 0) {
+    contenedorTexto.textContent += "Dona - " + cantidad4 + " piezas - Precio: $18\n";
+}
+
+if (cantidad5 > 0) {
+    contenedorTexto.textContent += "Oreja - " + cantidad5 + " piezas - Precio: $16\n";
+}
+
+if (cantidad6 > 0) {
+    contenedorTexto.textContent += "Ojo - " + cantidad6 + " piezas - Precio: $18\n";
+}
+
+if (cantidad7 > 0) {
+    contenedorTexto.textContent += "Bigote - " + cantidad7 + " piezas - Precio: $15\n";
+}
+
+if (cantidad8 > 0) {
+    contenedorTexto.textContent += "Chilindrina - " + cantidad8 + " piezas - Precio: $17\n";
+}
+
+contenedorTexto.textContent += "\nMonto final: $" + totalRecuperado;
+
+    </script>
+
+</body>
+</html>

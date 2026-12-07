@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+        <meta name="description" content="" />
+        <meta name="author" content="" />
+        <title>panaderia favi</title>
+        <link rel="icon" type="image/x-icon" href="assets/favicon.ico" />
+        <script src="https://use.fontawesome.com/releases/v6.3.0/js/all.j" crossorigin="anonymous"></script>
+        <link href="https://fonts.googleapis.com/css?family=Montserrat:400,700" rel="stylesheet" type="text/css" />
+        <link href="https://fonts.googleapis.com/css?family=Roboto+Slab:400,100,300,700" rel="stylesheet" type="text/css" />
+        <link href="css/styles.css" rel="stylesheet" />
+  <style>
+     {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    body {
+      background-color: #FFF4E2;
+      color: #4a3b32;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      padding: 20px;
+    }
+
+    .card {
+      background: #ffffff;
+      width: 100%;
+      max-width: 400px;
+      border-radius: 16px;
+      box-shadow: 0 10px 25px rgba(139, 69, 19, 0.12);
+      border: 1px solid #ebd8cb;
+      overflow: hidden;
+    }
+
+    .header {
+      background: linear-gradient(135deg, #8b4513, #d2691e);
+      color: #ffffff;
+      padding: 25px;
+      text-align: center;
+    }
+
+    .header h1 {
+      font-size: 1.6rem;
+      margin-bottom: 5px;
+    }
+
+    .header p {
+      font-size: 0.9rem;
+      opacity: 0.9;
+    }
+
+    .status-banner {
+      padding: 12px;
+      text-align: center;
+      font-weight: bold;
+      font-size: 0.95rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+    }
+
+    .status-banner.abierto {
+      background-color: #e6f4ea;
+      color: #137333;
+    }
+
+    .status-banner.cerrado {
+      background-color: #fce8e6;
+      color: #c5221f;
+    }
+
+    .dot {
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      display: inline-block;
+    }
+
+    .abierto .dot {
+      background-color: #1e8e3e;
+      box-shadow: 0 0 8px #1e8e3e;
+    }
+
+    .cerrado .dot {
+      background-color: #d93025;
+    }
+
+    .horarios-list {
+      padding: 20px 25px;
+    }
+
+    .row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 12px 0;
+      border-bottom: 1px dashed #e8d7cd;
+    }
+
+    .row:last-child {
+      border-bottom: none;
+    }
+
+    .dia {
+      font-weight: 600;
+    }
+
+    .horas {
+      font-size: 0.95rem;
+      color: #6e5849;
+    }
+
+    .row.hoy {
+      background-color: #fff8f3;
+      margin: 0 -10px;
+      padding: 12px 10px;
+      border-radius: 8px;
+      border-bottom: none;
+    }
+
+    .row.hoy .dia {
+      color: #d2691e;
+    }
+
+    .badge-hoy {
+      font-size: 0.75rem;
+      background: #d2691e;
+      color: white;
+      padding: 2px 6px;
+      border-radius: 4px;
+      margin-left: 6px;
+    }
+
+    .special-notice {
+      background-color: #fff3cd;
+      color: #856404;
+      padding: 12px;
+      margin: 0 25px 20px 25px;
+      border-radius: 8px;
+      font-size: 0.85rem;
+      text-align: center;
+      border-left: 4px solid #ffebaba0;
+    }
+
+    .footer {
+      text-align: center;
+      padding: 15px;
+      font-size: 0.8rem;
+      color: #9c8273;
+      border-top: 1px solid #f3e8e0;
+    }
+  </style>
+</head>
+<body id="page-top">
+          <nav class="navbar navbar-expand-lg navbar-dark fixed-top" id="mainNav">
+            <div class="container">
+                
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarResponsive" aria-controls="navbarResponsive" aria-expanded="false" aria-label="Toggle navigation">
+                    Menu
+                    <i class="fas fa-bars ms-1"></i>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarResponsive">
+                    <ul class="navbar-nav text-uppercase ms-auto py-4 py-lg-0">
+                      <li class="nav-item"><a class="nav-link" href="inicio.html">inicio</a></li>
+                        <li class="nav-item"><a class="nav-link" href="proyectos.html">menu</a></li>
+                        <li class="nav-item"><a class="nav-link" href="CATALOGOPANADERIA.html">comprar</a></li>
+                        <li class="nav-item"><a class="nav-link" href="horario.html">horarios</a></li>
+                        <li class="nav-item"><a class="nav-link" href="planes.html">planes tarifarios</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+
+  <div class="card">
+    <div class="header">
+      <h1> Panadería fabi pan</h1>
+      <p>Pan caliente todos los días</p>
+    </div>
+    <div id="status-banner" class="status-banner cerrado">
+      <span class="dot"></span>
+      <span id="status-text">Cargando estado...</span>
+    </div>
+    <div class="horarios-list">
+      <div class="row" id="dia-1">
+        <span class="dia">Lunes</span>
+        <span class="horas">6:00 PM - 9:30 PM</span>
+      </div>
+      <div class="row" id="dia-2">
+        <span class="dia">Martes</span>
+        <span class="horas">6:00 PM - 9:30 PM</span>
+      </div>
+      <div class="row" id="dia-3">
+        <span class="dia">Miércoles</span>
+        <span class="horas">6:00 PM - 9:30 PM</span>
+      </div>
+      <div class="row" id="dia-4">
+        <span class="dia">Jueves</span>
+        <span class="horas">6:00 PM - 9:30 PM</span>
+      </div>
+      <div class="row" id="dia-5">
+        <span class="dia">Viernes</span>
+        <span class="horas">6:00 PM - 9:30 PM</span>
+      </div>
+      <div class="row" id="dia-6">
+        <span class="dia">Sábado</span>
+        <span class="horas">6:00 PM - 9:30 PM</span>
+      </div>
+      <div class="row" id="dia-0">
+        <span class="dia">Domingo</span>
+        <span class="horas">NO HAY SERVICIO</span>
+      </div>
+    </div>
+
+    <div class="special-notice">
+       <strong>Tanda de pan dulce:</strong> 6:00 PM y 9:30 PM
+    </div>
+
+    <div class="footer">
+       Av. | telefono:55 1896 5874
+    </div>
+  </div>
+
+  <script>
+    const horarios = {
+      1: { inicio: 6.0, fin: 20.5 }, 
+      2: { inicio: 6.0, fin: 20.5 }, 
+      3: { inicio: 6.0, fin: 20.5 }, 
+      4: { inicio: 6.0, fin: 20.5 }, 
+      5: { inicio: 6.0, fin: 20.5 }, 
+      6: { inicio: 7.0, fin: 21.0 }, 
+      0: { inicio: 7.0, fin: 15.0 } 
+    };
+    function actualizarEstado() {
+      const ahora = new Date();
+      const diaSemana = ahora.getDay();
+      const horaActual = ahora.getHours() + (ahora.getMinutes() / 60);
+      const horarioHoy = horarios[diaSemana];
+      const banner = document.getElementById('status-banner');
+      const texto = document.getElementById('status-text');
+      const filaHoy = document.getElementById(`dia-${diaSemana}`);
+      if (filaHoy && !filaHoy.classList.contains('hoy')) {
+        filaHoy.classList.add('hoy');
+        const etiqueta = document.createElement('span');
+        etiqueta.className = 'badge-hoy';
+        etiqueta.textContent = 'HOY';
+        filaHoy.querySelector('.dia').appendChild(etiqueta);
+      }
+      if (horaActual >= horarioHoy.inicio && horaActual < horarioHoy.fin) {
+        banner.className = 'status-banner abierto';
+        texto.textContent = '¡Estamos ABIERTOS! Pasa por tu pan';
+      } else {
+        banner.className = 'status-banner cerrado';
+        texto.textContent = 'CERRADO en este momento';
+      }
+    }
+    actualizarEstado();
+    setInterval(actualizarEstado, 60000);
+  </script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js"></script>
+        <!-- Core theme JS-->
+        <script src="js/scripts.js"></script>
+        <!-- * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * *-->
+        <!-- * *                               SB Forms JS                               * *-->
+        <!-- * * Activate your form at https://startbootstrap.com/solution/contact-forms * *-->
+        <!-- * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * *-->
+        <script src="https://cdn.startbootstrap.com/sb-forms-latest.js"></script>
+</body>
+</html>
